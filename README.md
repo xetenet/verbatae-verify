@@ -47,3 +47,7 @@ Do not open the app. Delete the file and tell the person who sent it to you, so 
 ## What this proves, and what it does not
 
 A matching fingerprint shows your file is byte-for-byte the build listed here. It does not say anything about a build newer than the one listed, or about files that are not the Verbatae disk image or the Verbatae Windows installer.
+
+## Contact
+
+Email contact@xete.net. Security reports: see [SECURITY.md](SECURITY.md).
